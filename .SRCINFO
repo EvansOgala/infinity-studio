@@ -1,0 +1,20 @@
+pkgbase = infinity-studio-git
+	pkgdesc = Qt desktop app for managing Infinity Linux ISO profiles
+	pkgver = 0.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/EvansOgala/infinity-studio
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = ninja
+	depends = gcc-libs
+	depends = git
+	depends = qt6-base
+	optdepends = polkit: authenticate ISO builds with administrator privileges
+	optdepends = polkit-gnome: graphical PolicyKit authentication agent
+	provides = infinity-studio
+	conflicts = infinity-studio
+	source = git+https://github.com/EvansOgala/infinity-studio.git
+	sha256sums = SKIP
+
+pkgname = infinity-studio-git

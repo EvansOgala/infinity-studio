@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.evans.InfinityStudio</id>
+  <name>Infinity Studio</name>
+  <summary>Build and maintain Infinity Linux ISO profiles</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="org.infinitylinux">
+    <name>Infinity Linux</name>
+  </developer>
+  <url type="homepage">https://github.com/EvansOgala/infinity-studio</url>
+  <launchable type="desktop-id">org.evans.InfinityStudio.desktop</launchable>
+  <provides>
+    <binary>infinity-studio</binary>
+  </provides>
+  <description>
+    <p>Infinity Studio manages the Plasma and GNOME ISO profiles for Infinity Linux.</p>
+    <p>It can clone profiles, edit package and pacman settings, guide common service setup,
+    validate profile files, and run a reviewed build script with administrator approval.</p>
+  </description>
+  <categories>
+    <category>Development</category>
+    <category>System</category>
+  </categories>
+</component>

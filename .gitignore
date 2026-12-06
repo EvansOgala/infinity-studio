@@ -1,0 +1,6 @@
+/build/
+/pkg/
+/src/infinity-studio/
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.src.tar.gz

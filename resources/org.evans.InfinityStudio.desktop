@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Infinity Studio
+GenericName=Arch ISO Profile Manager
+Comment=Clone, edit, validate, and build Infinity Linux ISO profiles
+Exec=infinity-studio
+Icon=org.evans.InfinityStudio
+Terminal=false
+Categories=Development;System;
+StartupNotify=true
+StartupWMClass=InfinityStudio
